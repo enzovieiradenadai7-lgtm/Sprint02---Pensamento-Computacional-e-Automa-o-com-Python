@@ -35,13 +35,13 @@ Auxiliar o usuário na tomada de decisão sobre quando e quanto custará recarre
 ## Arquitetura do Sistema
 
 Usuário
-↓
+
 Interface Web (HTML/CSS)
-↓
+
 JavaScript (Processamento)
-↓
+
 Cálculo de Energia + Tarifação + IA
-↓
+
 Dashboard de Resultados
 
 Usuário → Interface → Cálculos → IA → Dashboard
